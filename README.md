@@ -21,18 +21,13 @@ The Dock keeps apps where you pinned them. RecentTouch puts the ones you just us
 
 ## Install
 
-You need Apple's command line tools (`xcode-select --install`). Download or clone this repository, open its folder in Terminal, and run:
+**[Download RecentTouch](https://github.com/defmylife/recent-touch/releases/latest/download/RecentTouch.zip)**, unzip it, move it to Applications, and open it. It runs on Apple silicon and Intel.
 
-```bash
-make run
-```
+To start it at login, add it in System Settings → General → Login Items. To quit, run `pkill -x RecentTouch` in Terminal.
 
-This builds `build/RecentTouch.app` and opens it. To keep it, move it to Applications. To start it at login, add it in System Settings → General → Login Items.
+### Build it yourself
 
-| To | Do this |
-|---|---|
-| Quit | `make stop` |
-| Update | Get the latest code, then run `make stop` and `make run` |
+With Apple's command line tools (`xcode-select --install`), clone this repository and run `make run` in its folder.
 
 ## Make it yours
 
@@ -60,7 +55,8 @@ defaults delete io.github.defmylife.recent-touch
 
 ## Good to know
 
-- **Tested on** a 13-inch MacBook Pro (M2, 2022) with macOS 27.2.1. Other Touch Bar Macs may work but haven't been tried.
+- **Tested on** a 13-inch MacBook Pro (M2, 2022) with macOS 27.2.1. Other Touch Bar Macs, including Intel ones, may work but haven't been tried.
+- **It isn't notarized by Apple,** so macOS blocks the download until you allow it.
 - **It uses private Apple APIs.** Apple only lets the front app use the Touch Bar, so there is no official way to stay visible. A macOS update could break it, and it can't go on the App Store.
 - **The pictures are illustrations,** drawn with the app's own sizes and colors.
 
