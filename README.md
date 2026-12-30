@@ -1,4 +1,7 @@
-<h1 align="center">RecentTouch</h1>
+<h1 align="center">
+  <img src="images/icon.png" width="112" alt=""><br>
+  RecentTouch
+</h1>
 
 <p align="center">Your recent Mac apps, one tap away on the Touch Bar.</p>
 
@@ -10,11 +13,11 @@
 
 The Dock keeps apps where you pinned them. RecentTouch puts the ones you just used first, and keeps them there whatever app you're in.
 
-- 👆 **Tap to switch.** The app you were just in is always the first button.
-- 🎨 **Find it by color.** Your last three apps take their color from their icons.
-- 👉 **Swipe for the rest.** Every open app is in the row, most recent first.
-- 🙈 **Hide it when you want.** ✕ puts it away, and the four-square button in the Control Strip brings it back.
-- 🔒 **Nothing leaves your Mac.** It only switches apps. It has no network code and needs no special permissions.
+- **Tap to switch.** The app you were just in is always the first button.
+- **Find it by color.** Your last three apps take their color from their icons.
+- **Swipe for the rest.** Every open app is in the row, most recent first.
+- **Hide it when you want.** ✕ puts it away, and the four-square button in the Control Strip brings it back.
+- **Nothing leaves your Mac.** It only switches apps. It has no network code and needs no special permissions.
 
 ## Install
 

@@ -5,6 +5,7 @@
   <key>CFBundleName</key><string>RecentTouch</string>
   <key>CFBundleExecutable</key><string>RecentTouch</string>
   <key>CFBundleIdentifier</key><string>io.github.defmylife.recent-touch</string>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
   <key>CFBundlePackageType</key><string>APPL</string>
   <key>CFBundleShortVersionString</key><string>0.1.0</string>
   <key>LSMinimumSystemVersion</key><string>14.0</string>
